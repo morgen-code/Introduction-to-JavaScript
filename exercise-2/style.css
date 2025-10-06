@@ -1,0 +1,10 @@
+body {
+  font-family: sans-serif;
+  margin: 20px;
+}
+.form-group {
+  margin-bottom: 15px;
+}
+.error {
+  color: red;
+}
